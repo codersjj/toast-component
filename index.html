@@ -4,7 +4,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>GreatFrontEnd Projects</title>
+    <title>Toast Component | GreatFrontEnd Projects</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -16,7 +16,7 @@
     <!-- Tailwind CDN allows you to use Tailwind classes immediately in your HTML without any installation steps. 
       If you're not using Tailwind, you may delete the <script> -->
     <!-- Get started on Tailwind: https://tailwindcss.com/docs/installation/play-cdn -->
-    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 
     <link rel="icon" href="img/favicon.ico" sizes="any" />
     <style>
@@ -25,9 +25,85 @@
   </head>
   <body>
     <!-- Add your site or application content here -->
-    <h1 class="text-5xl text-center font-semibold pt-20">
+    <!-- <h1 class="text-5xl text-center font-semibold pt-20">
       Hello world! Write your content here.
-    </h1>
+    </h1> -->
+    <div class="h-screen flex flex-col">
+      <div class="h-full grid grid-cols-4 gap-4 p-4 md:grid-cols-6 md:gap-8 md:p-8 min-[1440px]:grid-cols-12!">
+        <div class="col-span-full flex justify-center items-center">
+          <div class="flex flex-col gap-6">
+            <!-- Success toast -->
+            <div
+              class="flex justify-center"
+              id="toast"
+              role="alert"
+              aria-live="assertive"
+              aria-atomic="true"
+            >
+              <div class="flex items-center gap-3 pt-1 pr-2.5 pb-1 pl-1 w-fit bg-green-50 rounded-full text-green-700 font-medium text-sm">
+                <div
+                  class="px-2.5 py-0.5 bg-white rounded-full shadow-[0_1px_3px_rgba(0,0,0,0.1),0_1px_2px_rgba(0,0,0,0.06)]"
+                >
+                  Success
+                </div>
+                <div>Your content successfully added!</div>
+              </div>
+            </div>
+
+            <!-- Error toast -->
+            <div
+              class="flex justify-center"
+              role="alert"
+              aria-live="assertive"
+              aria-atomic="true"
+            >
+              <div class="flex items-center gap-3 pt-1 pr-2.5 pb-1 pl-1 w-fit bg-red-50 rounded-full font-medium text-sm">
+                <div
+                  class="text-red-800 px-2.5 py-0.5 bg-white rounded-full shadow-[0_1px_3px_rgba(0,0,0,0.1),0_1px_2px_rgba(0,0,0,0.06)]"
+                >
+                  Error
+                </div>
+                <div class="text-red-600">Your content successfully deleted!</div>
+              </div>
+            </div>
+
+            <!-- Warning toast -->
+            <div
+              class="flex justify-center"
+              role="alert"
+              aria-live="assertive"
+              aria-atomic="true"
+            >
+              <div class="flex items-center gap-3 pt-1 pr-2.5 pb-1 pl-1 w-fit bg-amber-50 rounded-full font-medium text-sm">
+                <div
+                  class="text-amber-700 px-2.5 py-0.5 bg-white rounded-full shadow-[0_1px_3px_rgba(0,0,0,0.1),0_1px_2px_rgba(0,0,0,0.06)]"
+                >
+                  Warning
+                </div>
+                <div class="text-red-700">Your image is 5Mb, it may load longer!</div>
+              </div>
+            </div>
+
+            <!-- Info toast -->
+            <div
+              class="flex justify-center"
+              role="alert"
+              aria-live="assertive"
+              aria-atomic="true"
+            >
+              <div class="flex items-center gap-3 pt-1 pr-2.5 pb-1 pl-1 w-fit bg-gray-50 rounded-full font-medium text-sm">
+                <div
+                  class="text-neutral-600 px-2.5 py-0.5 bg-white rounded-full shadow-[0_1px_3px_rgba(0,0,0,0.1),0_1px_2px_rgba(0,0,0,0.06)]"
+                >
+                  Info
+                </div>
+                <div class="text-neutral-600">Your content is publicly visible</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
 
     <!-- Attribute this challenge to yourself! -->
     <div class="credits" data-gfe-screenshot-exclude="true">
@@ -38,9 +114,9 @@
         >GreatFrontEnd Projects</a
       >. Built by
       <a
-        href="https://www.greatfrontend.com/projects/u/username"
+        href="https://www.greatfrontend.com/projects/u/codersjj"
         target="_blank"
-        >Your Name</a
+        >Shane</a
       >.
     </div>
     <script src="js/index.js"></script>
